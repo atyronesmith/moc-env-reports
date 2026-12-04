@@ -1,0 +1,30 @@
+index_title: Mass Open Cloud environment reports
+moc_env_ref: v0.2.0
+
+reports:
+  - id: charts-summary
+    title: Chart summary
+    command: [charts, --format, markdown]
+
+  # Per-cluster detail without chart-value notes. The `page` and `reference`
+  # views embed notes from oac-apps, and those notes can include operator
+  # commands such as `oc get pvc`; they stay out of the public set.
+  - id: charts-cluster-oac-prod
+    title: oac-prod charts by cluster
+    command: [charts, --view, cluster, oac-prod, --format, markdown]
+
+  - id: charts-cluster-compliant-dev
+    title: compliant-dev charts by cluster
+    command: [charts, --view, cluster, compliant-dev, --format, markdown]
+
+  - id: chart-values
+    title: Chart values guide
+    command: [document-values]
+
+  - id: status-oac-prod
+    title: oac-prod status
+    command: [status, oac-prod, --format, markdown, --no-prs]
+
+  - id: status-compliant-dev
+    title: compliant-dev status
+    command: [status, compliant-dev, --format, markdown, --no-prs]
