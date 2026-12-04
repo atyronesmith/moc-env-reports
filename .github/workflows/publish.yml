@@ -25,7 +25,6 @@ env:
   MOC_ENV_REF: ${{ vars.MOC_ENV_REF }}
   MOC_ENV_REQUIRE_REDACTION: "1"
   MOC_ENV_REDACTION_KEY: ${{ secrets.MOC_ENV_REDACTION_KEY }}
-  MOC_ENV_CACHE_DIR: ${{ runner.temp }}/moc-env-cache
 
 jobs:
   publish:
