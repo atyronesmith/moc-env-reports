@@ -17,10 +17,6 @@ reports:
     title: compliant-dev charts by cluster
     command: [charts, --view, cluster, compliant-dev, --format, markdown]
 
-  - id: chart-values
-    title: Chart values guide
-    command: [document-values]
-
   - id: status-oac-prod
     title: oac-prod status
     command: [status, oac-prod, --format, markdown, --no-prs]
