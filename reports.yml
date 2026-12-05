@@ -1,5 +1,5 @@
 index_title: Mass Open Cloud environment reports
-moc_env_ref: v0.2.4
+moc_env_ref: v0.2.5
 
 reports:
   - id: charts-summary
